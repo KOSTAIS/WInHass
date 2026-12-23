@@ -1,0 +1,18 @@
+{
+  "entity": {
+    "binary_sensor": {
+      "ignition": { "default": "mdi:engine-off", "state": { "on": "mdi:engine" } }
+    },
+    "event": { "vehicle_event": { "default": "mdi:car-emergency" } },
+    "sensor": {
+      "driver": { "default": "mdi:account" },
+      "engine_hours": { "default": "mdi:engine" },
+      "gsm_signal": { "default": "mdi:signal" },
+      "heading": { "default": "mdi:compass" },
+      "maintenance": { "default": "mdi:wrench-clock" },
+      "odometer": { "default": "mdi:counter" },
+      "satellites": { "default": "mdi:satellite-variant" },
+      "status": { "default": "mdi:car-info" }
+    }
+  }
+}

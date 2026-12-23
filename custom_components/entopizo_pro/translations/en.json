@@ -1,0 +1,141 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Entopizo Pro",
+        "description": "Create an API key in Entopizo Pro under Settings → Integrations / API. It needs at least the scopes vehicles:read and positions:read; sensors:read, events:read, maintenance:read and drivers:read add more entities.",
+        "data": {
+          "api_key": "API key",
+          "url": "Address"
+        },
+        "data_description": {
+          "url": "The address where you open Entopizo Pro."
+        }
+      },
+      "reauth_confirm": {
+        "title": "API key no longer valid",
+        "description": "Entopizo Pro no longer accepts the API key. Enter a new one.",
+        "data": {
+          "api_key": "API key"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not read data from Entopizo Pro. If the key is limited to certain IP addresses, check that yours is allowed.",
+      "invalid_auth": "The API key is unknown, expired or revoked.",
+      "invalid_url": "Enter an address that starts with https://.",
+      "missing_scope": "The API key needs the scopes vehicles:read and positions:read.",
+      "rate_limited": "Too many requests. Wait a few minutes and try again."
+    },
+    "abort": {
+      "already_configured": "This API key is already set up.",
+      "reauth_successful": "The new API key was saved."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Update positions every"
+        },
+        "data_description": {
+          "scan_interval": "Entopizo allows every 30 seconds at the fastest."
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "ignition": {
+        "name": "Ignition"
+      }
+    },
+    "event": {
+      "vehicle_event": {
+        "name": "Event",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "geofence_enter": "Entered geofence",
+              "geofence_exit": "Left geofence",
+              "overspeed": "Overspeed",
+              "ignition_on": "Ignition on",
+              "ignition_off": "Ignition off",
+              "alarm": "Alarm",
+              "dvir_critical_defect": "Critical defect in inspection",
+              "dvir_missing": "Inspection missing",
+              "maintenance_due": "Maintenance due",
+              "document_expiring": "Document expiring",
+              "custom": "Custom",
+              "backup_active": "Backup tracker active",
+              "tacho_overdue": "Tachograph download overdue",
+              "road_overspeed": "Over the road's speed limit",
+              "shift_start": "Shift started",
+              "shift_end": "Shift ended",
+              "sensor": "Sensor",
+              "towing": "Towing",
+              "device_movement": "Tracker moved",
+              "device_offline": "Tracker offline",
+              "device_online": "Tracker online",
+              "movement_start": "Started moving",
+              "shallow_water": "Shallow water",
+              "fuel_refuel": "Refuelled",
+              "fuel_drain": "Fuel drained",
+              "long_stop": "Long stop",
+              "battery_low": "Battery low",
+              "power_loss": "Power loss"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "status": {
+        "name": "Status",
+        "state": {
+          "moving": "Moving",
+          "running": "Running",
+          "idle": "Idling",
+          "stopped": "Stopped",
+          "offline": "Offline"
+        }
+      },
+      "odometer": {
+        "name": "Odometer"
+      },
+      "engine_hours": {
+        "name": "Engine hours"
+      },
+      "driver": {
+        "name": "Driver"
+      },
+      "external_voltage": {
+        "name": "Vehicle battery voltage"
+      },
+      "battery_voltage": {
+        "name": "Tracker battery voltage"
+      },
+      "last_seen": {
+        "name": "Last seen"
+      },
+      "heading": {
+        "name": "Heading"
+      },
+      "satellites": {
+        "name": "Satellites"
+      },
+      "gsm_signal": {
+        "name": "GSM signal"
+      },
+      "maintenance": {
+        "name": "Maintenance: {title}",
+        "state": {
+          "overdue": "Overdue",
+          "due_soon": "Due soon",
+          "ok": "OK",
+          "unknown": "Not known"
+        }
+      }
+    }
+  }
+}

@@ -13,3 +13,11 @@ any browser through Home Assistant, including the mobile app.
 4. Turn on **Show in sidebar** and click **WinBox** in the sidebar.
 
 See [winbox/DOCS.md](winbox/DOCS.md) for options and details.
+
+## Entopizo Pro integration
+
+This repository also holds an integration that brings the vehicles of an
+[Entopizo Pro](https://entopizo.com) account into Home Assistant: location,
+speed, driver, voltages, named sensors, maintenance and events. It is separate
+from the WinBox add-on and is installed differently; see
+[custom_components/entopizo_pro/README.md](custom_components/entopizo_pro/README.md).

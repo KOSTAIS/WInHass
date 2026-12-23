@@ -1,0 +1,12 @@
+{
+  "domain": "entopizo_pro",
+  "name": "Entopizo Pro",
+  "codeowners": ["@KOSTAIS"],
+  "config_flow": true,
+  "documentation": "https://github.com/KOSTAIS/WInHass/blob/main/custom_components/entopizo_pro/README.md",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/KOSTAIS/WInHass/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

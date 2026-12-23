@@ -1,0 +1,141 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Entopizo Pro",
+        "description": "Δημιούργησε ένα κλειδί API στο Entopizo Pro: Ρυθμίσεις → Ενοποιήσεις / API. Χρειάζεται τουλάχιστον τα scopes vehicles:read και positions:read· τα sensors:read, events:read, maintenance:read και drivers:read προσθέτουν περισσότερες οντότητες.",
+        "data": {
+          "api_key": "Κλειδί API",
+          "url": "Διεύθυνση"
+        },
+        "data_description": {
+          "url": "Η διεύθυνση όπου ανοίγεις το Entopizo Pro."
+        }
+      },
+      "reauth_confirm": {
+        "title": "Το κλειδί API δεν ισχύει πια",
+        "description": "Το Entopizo Pro δεν δέχεται πια το κλειδί API. Δώσε ένα νέο.",
+        "data": {
+          "api_key": "Κλειδί API"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Δεν ήταν δυνατή η ανάγνωση δεδομένων από το Entopizo Pro. Αν το κλειδί περιορίζεται σε ορισμένες διευθύνσεις IP, έλεγξε ότι επιτρέπεται η δική σου.",
+      "invalid_auth": "Το κλειδί API είναι άγνωστο, ληγμένο ή ανακληθέν.",
+      "invalid_url": "Δώσε μια διεύθυνση που αρχίζει με https://.",
+      "missing_scope": "Το κλειδί API χρειάζεται τα scopes vehicles:read και positions:read.",
+      "rate_limited": "Πάρα πολλά αιτήματα. Περίμενε λίγα λεπτά και δοκίμασε ξανά."
+    },
+    "abort": {
+      "already_configured": "Αυτό το κλειδί API έχει ήδη ρυθμιστεί.",
+      "reauth_successful": "Το νέο κλειδί API αποθηκεύτηκε."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "data": {
+          "scan_interval": "Ενημέρωση θέσεων κάθε"
+        },
+        "data_description": {
+          "scan_interval": "Η Entopizo επιτρέπει το συντομότερο κάθε 30 δευτερόλεπτα."
+        }
+      }
+    }
+  },
+  "entity": {
+    "binary_sensor": {
+      "ignition": {
+        "name": "Μίζα"
+      }
+    },
+    "event": {
+      "vehicle_event": {
+        "name": "Συμβάν",
+        "state_attributes": {
+          "event_type": {
+            "state": {
+              "geofence_enter": "Είσοδος σε γεωζώνη",
+              "geofence_exit": "Έξοδος από γεωζώνη",
+              "overspeed": "Υπέρβαση ταχύτητας",
+              "ignition_on": "Άνοιγμα μίζας",
+              "ignition_off": "Κλείσιμο μίζας",
+              "alarm": "Συναγερμός",
+              "dvir_critical_defect": "Κρίσιμη βλάβη σε επιθεώρηση",
+              "dvir_missing": "Λείπει επιθεώρηση",
+              "maintenance_due": "Οφείλεται συντήρηση",
+              "document_expiring": "Έγγραφο που λήγει",
+              "custom": "Προσαρμοσμένο",
+              "backup_active": "Ενεργός εφεδρικός tracker",
+              "tacho_overdue": "Εκπρόθεσμη λήψη ταχογράφου",
+              "road_overspeed": "Υπέρβαση ορίου δρόμου",
+              "shift_start": "Έναρξη βάρδιας",
+              "shift_end": "Λήξη βάρδιας",
+              "sensor": "Αισθητήρας",
+              "towing": "Ρυμούλκηση",
+              "device_movement": "Μετακίνηση tracker",
+              "device_offline": "Tracker εκτός σύνδεσης",
+              "device_online": "Tracker σε σύνδεση",
+              "movement_start": "Έναρξη κίνησης",
+              "shallow_water": "Ρηχά νερά",
+              "fuel_refuel": "Ανεφοδιασμός",
+              "fuel_drain": "Αφαίρεση καυσίμου",
+              "long_stop": "Παρατεταμένη στάση",
+              "battery_low": "Χαμηλή μπαταρία",
+              "power_loss": "Διακοπή τροφοδοσίας"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "status": {
+        "name": "Κατάσταση",
+        "state": {
+          "moving": "Σε κίνηση",
+          "running": "Σε λειτουργία",
+          "idle": "Ρελαντί",
+          "stopped": "Σταματημένο",
+          "offline": "Εκτός σύνδεσης"
+        }
+      },
+      "odometer": {
+        "name": "Χιλιομετρητής"
+      },
+      "engine_hours": {
+        "name": "Ώρες κινητήρα"
+      },
+      "driver": {
+        "name": "Οδηγός"
+      },
+      "external_voltage": {
+        "name": "Τάση μπαταρίας οχήματος"
+      },
+      "battery_voltage": {
+        "name": "Τάση μπαταρίας tracker"
+      },
+      "last_seen": {
+        "name": "Τελευταία επικοινωνία"
+      },
+      "heading": {
+        "name": "Κατεύθυνση"
+      },
+      "satellites": {
+        "name": "Δορυφόροι"
+      },
+      "gsm_signal": {
+        "name": "Σήμα GSM"
+      },
+      "maintenance": {
+        "name": "Συντήρηση: {title}",
+        "state": {
+          "overdue": "Εκπρόθεσμη",
+          "due_soon": "Πλησιάζει",
+          "ok": "Εντάξει",
+          "unknown": "Μη γνωστή"
+        }
+      }
+    }
+  }
+}
