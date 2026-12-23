@@ -3,7 +3,7 @@
   "name": "Entopizo Pro",
   "codeowners": ["@KOSTAIS"],
   "config_flow": true,
-  "documentation": "https://github.com/KOSTAIS/WInHass/blob/main/custom_components/entopizo_pro/README.md",
+  "documentation": "https://github.com/KOSTAIS/WInHass/blob/HEAD/custom_components/entopizo_pro/README.md",
   "integration_type": "hub",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/KOSTAIS/WInHass/issues",
